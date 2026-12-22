@@ -1,0 +1,11 @@
+# Build
+target/
+
+# IDE
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.factorypath
+bin/
